@@ -202,7 +202,7 @@
 > L'URL d'interaction avec le bot : **`https://bot.julman.fr/api`**
 
  - ### `GET /status`
-Donne le status du bot
+Donne le statut du bot
 
 > Réponse : 
 
