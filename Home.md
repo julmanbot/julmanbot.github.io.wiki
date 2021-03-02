@@ -199,7 +199,7 @@
 
 ## API
 
-> L'URL d'interaction avec le bot : **`http://45.92.108.156:2555/api`**
+> Le point d'interaction avec le bot : **`http://45.92.108.156:2555/api`**
 
  - ### `GET /status`
 Donne le statut du bot
